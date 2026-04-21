@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luis Ferrer | Web Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <aside class="sidebar">
+
+    <div class="avatar-wrapper">
+      <div class="avatar-placeholder"><span>LF</span></div>
+      <div class="avatar-glow"></div>
+    </div>
+
+    <h2 class="sidebar-name">LUIS</h2>
+
+    <nav>
+      <ul>
+        <li class="active"><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+      <i data-lucide="sun" class="icon-sun"></i>
+      <i data-lucide="moon" class="icon-moon"></i>
+    </button>
+
+    <div class="sidebar-socials">
+      <a href="https://wa.me/573136943159" class="social-icon" title="WhatsApp"><i data-lucide="message-circle"></i></a>
+    </div>
+
+  </aside>
+
+  <main class="main">
+
+    <section id="home" class="hero reveal">
+      <div class="available-badge">
+        <span class="available-dot"></span> Available for work
+      </div>
+      <p class="hero-tag">✦ Freelance Web Developer</p>
+      <h1>
+        <span class="name1">LUIS</span><br>
+        <span class="name2">FERRER</span>
+      </h1>
+      <p class="subtitle">
+        I build modern, fast & custom websites for businesses.<br>
+        <span class="highlight">Starting at $50 USD.</span>
+      </p>
+
+      <div class="badges">
+        <span class="badge"><i data-lucide="check-circle"></i> 100% Custom — No Templates</span>
+        <span class="badge"><i data-lucide="smartphone"></i> Mobile Friendly</span>
+        <span class="badge"><i data-lucide="zap"></i> Fast Delivery</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/573136943159" class="btn btn-primary">
+          <i data-lucide="message-circle"></i> Contact me on WhatsApp
+        </a>
+        <a href="#portfolio" class="btn btn-outline">View projects</a>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="about" class="section reveal">
+      <p class="section-tag">01 — About</p>
+      <h2 class="section-title">Who am I?</h2>
+      <p class="section-text">
+        I'm Luis Ferrer, a freelance web developer passionate about building digital experiences that actually work for businesses. I specialize in modern design, fast-loading sites, and fully custom solutions — no templates, ever.
+      </p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="portfolio" class="section reveal">
+      <p class="section-tag">02 — Portfolio</p>
+      <h2 class="section-title">My projects</h2>
+      <div class="projects">
+        
+        <a class="card reveal-card" href="https://portafolio-seven-henna-61.vercel.app/" target="_blank" rel="noopener">
+          <div class="card-icon"><i data-lucide="scissors"></i></div>
+          <h3>Barbershop</h3>
+          <p>Modern site with appointment booking and service showcase</p>
+          <span class="card-tag">HTML · CSS · JS</span>
+          <span class="card-link"><i data-lucide="external-link"></i> View live</span>
+        </a>
+
+        <a class="card reveal-card" href="https://restaurant-nm3b.vercel.app/" target="_blank" rel="noopener">
+          <div class="card-icon"><i data-lucide="utensils"></i></div>
+          <h3>Restaurant</h3>
+          <p>Digital menu and online ordering for delivery</p>
+          <span class="card-tag">HTML · CSS · JS</span>
+          <span class="card-link"><i data-lucide="external-link"></i> View live</span>
+        </a>
+
+        <a class="card reveal-card" href="https://shop-teal-eight-60.vercel.app/#quiz/" target="_blank" rel="noopener">
+          <div class="card-icon"><i data-lucide="shopping-bag"></i></div>
+          <h3>Online Store</h3>
+          <p>Product catalog with cart and payment integration</p>
+          <span class="card-tag">Next.js · Stripe</span>
+          <span class="card-link"><i data-lucide="external-link"></i> View live</span>
+        </a>
+
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="skills" class="section reveal">
+      <p class="section-tag">03 — Skills</p>
+      <h2 class="section-title">Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-pill">HTML</div>
+        <div class="skill-pill">CSS</div>
+        <div class="skill-pill accent">JavaScript</div>
+        <div class="skill-pill">React</div>
+        <div class="skill-pill accent">Next.js</div>
+        <div class="skill-pill">Git</div>
+        <div class="skill-pill">Figma</div>
+        <div class="skill-pill accent">Responsive Design</div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="process" class="section reveal">
+      <p class="section-tag">04 — Process</p>
+      <h2 class="section-title">How it works</h2>
+      <p class="section-text">Simple, clear and fast. Here's how we go from idea to live website.</p>
+
+      <div class="steps">
+
+        <div class="step reveal-card">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i data-lucide="message-square"></i></div>
+          <h3>Contact</h3>
+          <p>Tell me about your project — what you need, your goals and timeline. I'll reply within 24 hours.</p>
+        </div>
+
+        <div class="step-arrow"><i data-lucide="arrow-right"></i></div>
+
+        <div class="step reveal-card">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i data-lucide="pen-tool"></i></div>
+          <h3>Design</h3>
+          <p>I design and build your site from scratch — 100% custom, no templates. You review and request changes freely.</p>
+        </div>
+
+        <div class="step-arrow"><i data-lucide="arrow-right"></i></div>
+
+        <div class="step reveal-card">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i data-lucide="rocket"></i></div>
+          <h3>Deliver</h3>
+          <p>Your site goes live. I hand over all files and make sure everything works perfectly before closing.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="contact" class="section reveal">
+      <p class="section-tag">05 — Contact</p>
+      <h2 class="section-title">Let's talk</h2>
+      <p class="section-text">Tell me about your project and I'll send you a free quote.</p>
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <i data-lucide="user"></i>
+          <span>Luis Ferrer</span>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="mail"></i>
+          <a href="mailto:luiscristian0603@hotmail.com">luiscristian0603@hotmail.com</a>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="message-circle"></i>
+          <a href="https://wa.me/573136943159">WhatsApp</a>
+        </div>
+      </div>
+
+      <a href="mailto:luiscristian0603@hotmail.com" class="btn btn-primary" style="margin-top: 28px;">
+        <i data-lucide="send"></i> Send a message
+      </a>
+    </section>
+
+  </main>
+</div>
+
+<a href="https://wa.me/573136943159" class="whatsapp-float" title="Contact me on WhatsApp">
+  <i data-lucide="message-circle"></i>
+</a>
+
+<script>
+  // Initialize icons
+  lucide.createIcons();
+
+  // Theme toggle logic
+  const html = document.documentElement;
+  const btn  = document.getElementById('themeToggle');
+  const saved = localStorage.getItem('theme') || 'dark';
+  html.setAttribute('data-theme', saved);
+
+  btn.addEventListener('click', () => {
+    const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    html.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+
+  // Scroll reveal observer
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { 
+        e.target.classList.add('visible'); 
+        observer.unobserve(e.target); 
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Staggered card reveal observer
+  const cardObserver = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 120);
+        cardObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.reveal-card').forEach(el => cardObserver.observe(el));
+
+  // Active navigation link on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks  = document.querySelectorAll('.sidebar nav a');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.getAttribute('id');
+    });
+    navLinks.forEach(a => {
+      a.parentElement.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+</script>
+
+</body>
+</html>
